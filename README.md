@@ -2,6 +2,13 @@
 
 A Flutter app for field agents who work with unreliable coverage. Log a shop name, outcome and optional note. Each visit is saved on the phone before the app tries to sync it.
 
+## Clone the repository
+
+```sh
+git clone https://github.com/manishrelani/shop-visit.git
+cd shop-visit
+```
+
 ## Run the app
 
 Use Flutter with Dart 3.14 or a compatible later 3.x release. The project builds with Flutter 3.50.1 and Dart 3.14.0.
