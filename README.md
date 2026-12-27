@@ -2,6 +2,8 @@
 
 A Flutter app for field agents who work with unreliable coverage. Log a shop name, outcome and optional note. Each visit is saved on the phone before the app tries to sync it.
 
+[Demo video](https://drive.google.com/file/d/1XP9r4Yj4BaOtWh56Rk5H7EKYjcMTdTRL/view?usp=drive_link)
+
 ## Clone the repository
 
 ```sh
